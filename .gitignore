@@ -15,6 +15,7 @@ bld/
 [Ll]og/
 [Ll]ogs/
 publish/
-.vscode/settings.json
 WhichPharmaPortal/WhichPharmaPortal/ClientApp/.vscode/settings.json
 WhichPharmaPortal/node_modules/*
+config.bat
+node_modules
